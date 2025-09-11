@@ -15,8 +15,11 @@ By the end, you'll be able to create responsive, interactive, and visually appea
 ---
 ## Choose a topic below to start learning:
 
-- [HTML Basics](html.md)
+- [HTML](html.md)
+- [CSS](css.md)
+- [JavaScript](js.md)
 - [Tailwind CSS](tailwindcss.md)
 - [jQuery](jquery.md)
-
+- [Vue](vue.md)
+- [React](react.md)
 ---

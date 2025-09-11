@@ -56,3 +56,29 @@ Below are some of the most-used Tailwind CSS classes with short descriptions and
 
 > Replace `{color}`, `{size}`, `{n}`, `{weight}`, `{pos}` with actual values from Tailwind’s scale.
 ---
+
+# Tailwind CSS  
+
+Tailwind CSS is a utility-first CSS framework that makes it easy to build modern, responsive designs directly in your HTML.
+
+---
+# Tailwind CSS  
+
+Tailwind CSS is a utility-first CSS framework that makes it easy to build modern, responsive designs directly in your HTML.
+
+---
+## 📚 Learning Resources  
+
+Here are some helpful YouTube playlists and videos to learn Tailwind CSS:
+
+| Resource | Description |
+|----------|-------------|
+| [Tailwind CSS in 100 Seconds – Fireship](https://www.youtube.com/watch?v=mr15Xzb1Ook) | A super quick 100-second introduction to Tailwind CSS by Fireship. |
+| [Tailwind CSS Full Course – freeCodeCamp](https://www.youtube.com/watch?v=lCxcTsOHrjo) | A complete 3-hour Tailwind CSS course. |
+| [Tailwind CSS Crash Course – Traversy Media](https://www.youtube.com/watch?v=dFgzHOX84xQ) | A beginner-friendly crash course covering the basics of Tailwind CSS. |
+| [Tailwind CSS From Scratch – The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hH1tAjyUPZPjbj-7s200a4) | A full playlist covering Tailwind CSS step by step. |
+
+| [Tailwind CSS Documentation](https://tailwindcss.com/docs) | The official documentation — always up to date. |
+
+| [Awesome Tailwind CSS – GitHub](https://github.com/aniftyco/awesome-tailwindcss) | A curated list of awesome Tailwind CSS resources, tools, plugins, and starters. |
+---

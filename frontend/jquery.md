@@ -64,4 +64,20 @@ Here’s a small HTML page that changes text color when you click a button using
 | `.ajax(options)` | Perform AJAX requests. | `$.ajax({url:'data.json',success:fn});` |
 
 > These are the most common jQuery methods you’ll see in everyday frontend development.
+
+---
+
+## 📚 Learning Resources  
+
+Here are some helpful resources to learn jQuery:
+
+| Resource | Description |
+|----------|-------------|
+| [The Legend of jQuery in 100 Seconds – Fireship](https://www.youtube.com/watch?v=UU-GebNqdbg) | A quick 100-second summary of jQuery's history and usage by Fireship. |
+| [jQuery Crash Course – Traversy Media](https://www.youtube.com/watch?v=2OMzGhl9bEg) | A beginner-friendly crash course covering the basics of jQuery. |
+| [jQuery Tutorial – freeCodeCamp](https://www.youtube.com/watch?v=BWXggB-T1jQ) | A full jQuery course for beginners. |
+| [jQuery Official Documentation](https://api.jquery.com/) | The official jQuery API reference and docs. |
+| [jQuery Learning Center](https://learn.jquery.com/) | Official tutorials and guides from the jQuery team. |
+| [Awesome jQuery – GitHub](https://github.com/petk/awesome-jquery) | A curated list of awesome jQuery resources, plugins, and tools. |
+
 ---

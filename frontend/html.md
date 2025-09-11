@@ -138,3 +138,19 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
+## 📚 Learning Resources  
+
+Here are some helpful resources to learn HTML:
+
+| Resource | Description |
+|----------|-------------|
+| [HTML in 100 Seconds – Fireship](https://www.youtube.com/watch?v=ok-plXXHlWw) | A super quick 100-second introduction to HTML by Fireship. |
+| [HTML Crash Course – Traversy Media](https://www.youtube.com/watch?v=UB1O30fR-EE) | A beginner-friendly HTML crash course covering all basics. |
+| [HTML Full Course – freeCodeCamp](https://www.youtube.com/watch?v=pQN-pnXPaVg) | A complete 2-hour HTML5 course from freeCodeCamp. |
+
+| [Learn HTML – MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML) | Free interactive HTML tutorials from Mozilla Developer Network. |
+| [HTML5 Specification – WHATWG](https://html.spec.whatwg.org/multipage/) | The official living HTML standard/specification. |
+
+| [Awesome HTML – GitHub](https://github.com/diegocard/awesome-html5) | A curated list of awesome HTML5 resources, tools, and frameworks. |
+
+---
