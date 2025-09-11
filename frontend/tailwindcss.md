@@ -1,0 +1,58 @@
+# Tailwind CSS Basics  
+
+Tailwind CSS is a utility-first CSS framework.  
+It lets you style elements directly in your HTML using pre-defined classes.
+
+---
+
+## 1. Simple Example Using Tailwind CSS  
+
+Here’s a small webpage built with Tailwind CSS utilities:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Example</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+  <div class="bg-white shadow-lg rounded-xl p-6 max-w-sm text-center">
+    <h1 class="text-2xl font-bold text-gray-800 mb-4">Hello Tailwind</h1>
+    <p class="text-gray-600 mb-6">This is a simple card styled with Tailwind CSS utilities.</p>
+    <button class="bg-blue-500 hover:bg-blue-600 text-white font-medium py-2 px-4 rounded">
+      Click Me
+    </button>
+  </div>
+</body>
+</html>
+```
+---
+# Tailwind CSS – Common Utility Classes  
+
+Below are some of the most-used Tailwind CSS classes with short descriptions and examples.
+
+| Category | Class (Pattern) | Description | Example |
+|----------|-----------------|-------------|---------|
+| **Background** | `bg-{color}` | Set background color. | `bg-gray-100`, `bg-blue-500` |
+| **Text Color** | `text-{color}` | Set text color. | `text-gray-700`, `text-white` |
+| **Font Weight** | `font-{weight}` | Font weight (light, medium, bold). | `font-bold` |
+| **Font Size** | `text-{size}` | Text size (sm, base, lg, xl…). | `text-2xl` |
+| **Padding** | `p-{n}` `px-{n}` `py-{n}` | Add padding (all / x-axis / y-axis). | `p-4`, `px-6`, `py-2` |
+| **Margin** | `m-{n}` `mx-{n}` `my-{n}` | Add margin (all / x-axis / y-axis). | `m-4`, `mx-auto` |
+| **Width & Height** | `w-{n}` `h-{n}` | Control width and height. | `w-full`, `h-screen` |
+| **Border** | `border` `border-{color}` | Add border and color. | `border border-gray-300` |
+| **Border Radius** | `rounded` `rounded-lg` `rounded-full` | Add rounded corners. | `rounded-xl` |
+| **Shadow** | `shadow` `shadow-md` `shadow-lg` | Add box shadows. | `shadow-lg` |
+| **Flexbox** | `flex` `items-{pos}` `justify-{pos}` | Flex container and alignment. | `flex items-center justify-between` |
+| **Grid** | `grid` `grid-cols-{n}` `gap-{n}` | Grid layout and spacing. | `grid grid-cols-3 gap-4` |
+| **Hover Effects** | `hover:bg-{color}` | Change bg on hover. | `hover:bg-blue-600` |
+| **Cursor** | `cursor-pointer` | Show pointer cursor. | `cursor-pointer` |
+| **Position** | `absolute` `relative` `top-{n}` `left-{n}` | Control element position. | `absolute top-0 left-0` |
+| **Transition** | `transition` `duration-{n}` | Smooth transitions. | `transition duration-300` |
+
+> Replace `{color}`, `{size}`, `{n}`, `{weight}`, `{pos}` with actual values from Tailwind’s scale.
+---
