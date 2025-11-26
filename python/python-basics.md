@@ -19,7 +19,7 @@ print(type(name))  # <class 'str'>
 
 ---
 
-🔤 Strings
+## 🔤 String Operations
 
 greeting = "Hello"
 name = "Bob"
@@ -39,7 +39,7 @@ print(name.startswith("B"))  # True
 
 ---
 
-📦 Data Structures
+## 📦 Data Structures
 
 Lists
 
@@ -66,7 +66,7 @@ print(unique)  # {1, 2, 3}
 
 ---
 
-🔁 Control Flow
+## 🔁 Control Flow
 
 If/Elif/Else
 
@@ -92,7 +92,7 @@ while count < 3:
 
 ---
 
-🔧 Functions
+## 🔧 Functions
 
 def greet(name="World"):
     return f"Hello, {name}!"
@@ -103,7 +103,7 @@ print(greet("Alice"))
 
 ---
 
-📚 Modules
+## 📚 Modules & Imports
 
 import math
 print(math.sqrt(16))      # 4.0
@@ -112,7 +112,7 @@ print(math.pi)            # 3.14159...
 
 ---
 
-🧰 Built-in Functions
+## 🧰 Essential Functions
 
 len()      # Length
 type()     # Type
@@ -124,7 +124,7 @@ input()    # Get user input (as string)
 
 ---
 
-🧾 Type Conversion
+## 🧾 Type Conversion
 
 int("5")        # 5
 float("3.14")   # 3.14
@@ -134,7 +134,7 @@ list("abc")     # ['a', 'b', 'c']
 
 ---
 
-🐛 Error Handling
+## 🐛 Error Handling
 
 try:
     num = int(input("Enter a number: "))
@@ -147,7 +147,7 @@ except ValueError:
 
 ---
 
-📁 File Handling
+## 📁 File Operations
 
 with open("data.txt", "r") as file:
     content = file.read()
@@ -156,7 +156,7 @@ with open("data.txt", "r") as file:
 
 ---
 
-✅ Boolean Logic & Comparison
+## ✅ Boolean Logic
 
 x = 10
 y = 5
@@ -173,7 +173,7 @@ not(x == y)          # True
 
 ---
 
-🔄 List Comprehensions (Intro)
+## 💡 List Comprehensions
 
 squares = [x**2 for x in range(5)]
 print(squares)  # [0, 1, 4, 9, 16]
@@ -181,7 +181,7 @@ print(squares)  # [0, 1, 4, 9, 16]
 
 ---
 
-🧪 Sample Script
+## 🧪 Complete Example
 
 names = ["Alice", "Bob", "Charlie"]
 

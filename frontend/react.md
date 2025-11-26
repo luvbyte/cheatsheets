@@ -1,4 +1,4 @@
-# React  
+# ⚛️ React Cheatsheet  
 
 React is a popular **JavaScript library** for building user interfaces. It lets you build reusable, component-based UIs with a declarative syntax. React focuses only on the **view layer**, making it easy to create interactive and dynamic web apps.
 

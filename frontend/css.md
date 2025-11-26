@@ -1,11 +1,11 @@
-# CSS  
+# 🎨 CSS Styling Cheatsheet  
 
 CSS (Cascading Style Sheets) is used to **style HTML elements** — controlling layout, colors, fonts, spacing, and more.  
 It separates content (HTML) from design (CSS), making websites more maintainable and visually appealing.
 
 ---
 
-## 🚀 Simple CSS Example  
+## 🚀 Quick Start  
 
 A small HTML + CSS snippet:
 
@@ -55,7 +55,7 @@ A small HTML + CSS snippet:
 </html>
 ```
 ---
-## 📑 Most Used CSS Concepts / Properties
+## 🎯 Common Properties
 
 | Concept / Property | Description | Example |
 |-------------------|-------------|---------|

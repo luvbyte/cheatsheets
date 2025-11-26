@@ -1,4 +1,4 @@
-# JavaScript  
+# ⚡ JavaScript Cheatsheet  
 
 JavaScript (JS) is a versatile **programming language** used to create dynamic, interactive websites.  
 It can manipulate HTML/CSS, handle events, communicate with servers, and much more.

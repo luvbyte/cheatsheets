@@ -1,10 +1,10 @@
-# HTML Tags Reference
+# 🌐 HTML Tags Cheatsheet
 
 Below is a list of commonly used HTML tags, each with a simple description and example.
 
 ---
 
-## 1. Basic Structure
+## 🏗️ Document Structure
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -16,7 +16,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 2. Text Content
+## 📝 Text Elements
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -38,7 +38,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 3. Links & Lists
+## 🔗 Links & Navigation
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -52,7 +52,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 4. Images & Media
+## 📸 Media & Content
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -67,7 +67,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 5. Tables
+## 📊 Data Tables
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -82,7 +82,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 6. Forms
+## 📝 User Input Forms
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -103,7 +103,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 7. Semantic & Layout
+## 🏗️ Layout Elements
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -118,7 +118,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 8. Scripting
+## ⚡ Interactive Elements
 
 | Tag | Description | Example |
 |------|-------------|---------|
@@ -127,7 +127,7 @@ Below is a list of commonly used HTML tags, each with a simple description and e
 
 ---
 
-## 9. Others
+## 🛠️ Meta & Resources
 
 | Tag | Description | Example |
 |------|-------------|---------|

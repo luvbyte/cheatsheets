@@ -1,4 +1,4 @@
-# Vue.js  
+# 💚 Vue.js Cheatsheet  
 
 Vue.js is a **progressive JavaScript framework** for building user interfaces.  
 It is component-based, reactive, and focuses on simplicity and flexibility.

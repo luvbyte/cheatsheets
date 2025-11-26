@@ -1,4 +1,4 @@
-# jQuery Basics  
+# 📜 jQuery Cheatsheet  
 
 jQuery is a JavaScript library that simplifies HTML document traversal, event handling, and animations.  
 It lets you write less code to achieve common tasks.
